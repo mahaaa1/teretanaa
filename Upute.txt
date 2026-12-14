@@ -1,0 +1,14 @@
+﻿Zadatak 7 – Upravljanje teretanom
+
+Raspakuj ZIP, otvori Teretana.sln u Visual Studiju i pritisni F5.
+Potreban je paket .NET desktop development i .NET Framework 4.8 targeting pack.
+Za raspored kontrola odaberi Form1.cs i pritisni Shift+F7. Za kod pritisni F7.
+
+Cjenovnik se nalazi na početku Form1.cs. Prvo se saberu mjesečna cijena
+članarine i odabrani dodaci. Zbir se množi brojem mjeseci.
+Standardna članarina sa saunom za 3 mjeseca košta (50 + 10) × 3 = 180 KM.
+
+Za probu unesi ime, prezime i telefon, izaberi početak prije dva mjeseca
+i trajanje od jednog mjeseca. Klikni „Dodaj člana“, zatim „Provjeri istek članarine“.
+Članarina prestaje važiti na dan isteka. Datum se računa metodom AddMonths.
+Podaci se čuvaju na računaru u %LOCALAPPDATA%\Teretana\clanovi.xml.
